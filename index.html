@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Diary</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<header class="hero">
+    <div class="hero-content">
+        <p class="small-title">A little book of our love</p>
+        <h1>Our Love Diary</h1>
+        <p class="hero-subtitle">
+            Every page holds a memory,<br>
+            every memory holds you.
+        </p>
+        <div class="hero-heart">♡</div>
+        <button class="main-button" onclick="scrollToDiary()">
+            Open our diary
+        </button>
+    </div>
+</header>
+
+<section class="section intro" id="diary">
+    <div class="paper">
+        <p class="chapter-label">A letter for you</p>
+        <h2>To my favorite person</h2>
+
+        <p>This little diary is made especially for you. Every picture, every date, and every memory reminds me of how beautiful our story is.</p>
+
+        <p>We may have started as two people who once knew each other, but life gave us another chance to find our way back.</p>
+
+        <p>And this time, I want to keep every beautiful moment we create together.</p>
+
+        <div class="signature">
+            Forever choosing you,<br>
+            Your love
+        </div>
+    </div>
+</section>
+
+<section class="section timeline-section">
+    <p class="chapter-label">Chapter One</p>
+    <h2 class="section-title">The beginning of us</h2>
+    <p class="section-description">
+        From childhood memories to the love we have today.
+    </p>
+
+    <div class="timeline">
+
+        <article class="memory">
+            <div class="memory-date">July 02, 2026</div>
+            <div class="memory-card">
+                <img src="images/July%2002.jpg.jpg"
+                     alt="Our first TikTok conversation"
+                     class="photo"
+                     onclick="openPhoto(this)">
+
+                <h3>The day we found each other again</h3>
+
+                <p>You appeared in my TikTok Live. At first, I did not immediately realize that you were the same person from my childhood.</p>
+
+                <p>I checked your profile and eventually sent you a message. Little did I know, that simple moment would become the beginning of something beautiful.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">July 03, 2026</div>
+            <div class="memory-card">
+                <h3>Looking for you</h3>
+
+                <p>I tried to find your Facebook account, but I could not find it that day. Still, I did not give up looking for a way to reach you.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">July 04, 2026</div>
+            <div class="memory-card">
+
+                <div class="photo-grid">
+                    <img src="images/July%2004.jpg.jpg"
+                         alt="Our Messenger memory"
+                         class="photo"
+                         onclick="openPhoto(this)">
+
+                    <img src="images/July%2004.jpg%20(2).jpg"
+                         alt="Our conversation"
+                         class="photo"
+                         onclick="openPhoto(this)">
+                </div>
+
+                <h3>Messenger became our little world</h3>
+
+                <p>Our conversation moved to Messenger. We started sharing updates, talking more often, and slowly becoming part of each other's days.</p>
+
+                <p>From simple chats to video calls, we began finding comfort in each other's presence.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">July 08, 2026</div>
+            <div class="memory-card">
+                <img src="images/July%2008.jpg.jpg"
+                     alt="Our first LSM"
+                     class="photo"
+                     onclick="openPhoto(this)">
+
+                <h3>My first LSM for you</h3>
+
+                <p>This was the day I started sending you my little love messages. I wanted to make you happy and remind you how special you are.</p>
+
+                <p>And from that day on, I kept finding reasons to make you smile.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">July 14, 2026</div>
+            <div class="memory-card">
+                <img src="images/July%2014.jpg.jpg"
+                     alt="The day I wanted to see you"
+                     class="photo"
+                     onclick="openPhoto(this)">
+
+                <h3>The day I wanted you to visit</h3>
+
+                <p>I wanted to see you in person. I wanted to spend time with you and create memories beyond our conversations.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">July 16, 2026</div>
+            <div class="memory-card">
+                <img src="images/July%2016.jpg.jpg"
+                     alt="The day I asked to court you"
+                     class="photo"
+                     onclick="openPhoto(this)">
+
+                <h3>The day I asked to court you</h3>
+
+                <p>I asked if I could court you. I did not know what the future would bring, but I knew I did not want to lose you.</p>
+
+                <p>I wanted to prove my feelings through patience, effort, and sincere love.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">July 25, 2026</div>
+            <div class="memory-card">
+                <img src="images/July%2025.jpg.jpg"
+                     alt="Your visit to our home"
+                     class="photo"
+                     onclick="openPhoto(this)">
+
+                <h3>The day you came to our home</h3>
+
+                <p>You finally came to our house. Seeing you in person made everything feel more real.</p>
+
+                <p>It was one of those moments I wanted to keep in my heart for a very long time.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">August 14, 2026</div>
+            <div class="memory-card">
+                <h3>The day you finally said yes</h3>
+
+                <p>This is the day you accepted my love and became my girlfriend.</p>
+
+                <p>I will always remember how special this date is because it gave our story a beautiful new chapter.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">August 21, 2026</div>
+            <div class="memory-card">
+                <img src="images/August%2021.jpg.jpg"
+                     alt="The first flower I gave you"
+                     class="photo"
+                     onclick="openPhoto(this)">
+
+                <h3>Your first flower from me</h3>
+
+                <p>I gave you the very first flower you had been wishing for for such a long time.</p>
+
+                <p>Seeing you receive something you had always wanted made me so happy.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">August 30, 2026</div>
+            <div class="memory-card">
+                <img src="images/August%2030.jpg.jpg"
+                     alt="Three flowers for you"
+                     class="photo"
+                     onclick="openPhoto(this)">
+
+                <h3>Three more flowers for you</h3>
+
+                <p>We picked you up that day, and I surprised you again with three flowers.</p>
+
+                <p>Hahaha, because I really wanted to surprise you and make your heart happy.</p>
+            </div>
+        </article>
+
+        <article class="memory">
+            <div class="memory-date">November 13, 2026</div>
+            <div class="memory-card">
+
+                <div class="photo-grid">
+                    <img src="images/November%2013.jpg.jpg"
+                         alt="Our dance memory"
+                         class="photo"
+                         onclick="openPhoto(this)">
+
+                    <img src="images/November%2013.jpg%20(2).jpg"
+                         alt="You watching my dance"
+                         class="photo"
+                         onclick="openPhoto(this)">
+                </div>
+
+                <h3>The day you watched me dance</h3>
+
+                <p>I danced during our school Intramurals, and you came because you really wanted to see me perform.</p>
+
+                <p>Knowing that you were there made the moment even more special. It became one of the memories I will always treasure.</p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="section letter-section">
+    <div class="paper">
+        <p class="chapter-label">A little reminder</p>
+        <h2>Why I keep choosing you</h2>
+
+        <p>I choose you because you are the person who makes ordinary days feel special.</p>
+
+        <p>I choose you because your presence brings comfort to my heart.</p>
+
+        <p>I choose you because even after everything we have experienced, I still want to build a future with you.</p>
+
+        <p>I choose you because I love the person you are, not only during happy days, but also during the moments when life becomes difficult.</p>
+
+        <p>I want to grow with you, support your dreams, and create more memories that we can look back on someday.</p>
+
+        <div class="signature">You are still my favorite choice.</div>
+    </div>
+</section>
+
+<section class="section final-page">
+    <div class="paper final-paper">
+        <p class="chapter-label">The last page</p>
+        <h2>And our story continues...</h2>
+
+        <p>If I could go back to the day we first met, I would still want to know you again.</p>
+
+        <p>I would still choose to send that first message.</p>
+
+        <p>I would still choose to find you, to court you, to love you, and to make beautiful memories with you.</p>
+
+        <p>Thank you for being part of my life and for giving our story another chance.</p>
+
+        <p>This diary may have a last page, but my love for you does not end here.</p>
+
+        <button class="main-button" onclick="showSecret()">
+            Open my secret message
+        </button>
+
+        <div class="secret-message" id="secret">
+            <h3>My love,</h3>
+
+            <p>I love you so much. I am proud of you, I appreciate you, and I will always be grateful for the love you give me.</p>
+
+            <p>I hope we continue to choose each other with honesty, patience, understanding, and genuine love.</p>
+
+            <p>I want to see you achieve your dreams, and I hope I can be beside you as we build the future we have been dreaming of.</p>
+
+            <p class="secret-signature">
+                I love you, my love.<br>
+                Always.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- YOUR GOOD MORNING MESSAGE AT THE VERY END -->
+<section class="section final-letter-section" id="last-page">
+    <div class="paper final-letter-paper">
+        <p class="chapter-label">The very last page</p>
+        <h2>A good morning letter for mylove</h2>
+
+        <div class="final-message">
+
+            <p>Goodmorningggg, mylove kooo. Sana pagkagising mo, isa agad sa mga dahilan ng ngiti mo ay itong message na matatanggap mo mula sa taong sobra-sobra kang mahal. I hope you woke up with a peaceful heart, a happy mind, and a smile on your beautiful face. Gusto kong simulan mo ang araw mo na alam mong may isang taong sobrang proud sa'yo, sobrang thankful na dumating ka sa buhay niya, at sobrang saya dahil ikaw ang kasama niya sa journey na ito.</p>
+
+            <p>Mylove, thankyouuu so much for everything. Thankyou dahil sa kabila ng lahat ng nangyari sa atin, sa mga pagsubok, misunderstandings, tampuhan, at mga araw na hindi naging madali para sa ating dalawa, nandito ka pa rin. Thankyou dahil pinili mong mahalin ako, intindihin ako, at bigyan tayo ng pagkakataong ayusin at buuin ulit ang mga bagay na minsan nating nasaktan. Thankyou dahil hindi mo ako basta binitawan at dahil patuloy mong ipinaparamdam sa akin na may halaga ako, na mahalaga ako, at na may isang taong tunay na nagmamahal sa akin. Hindi ko man palaging nasasabi nang maayos, pero sobra-sobra kong pinapahalagahan lahat ng ginagawa mo para sa akin, kahit yung maliliit na bagay na baka akala mo ay ordinaryo lang.</p>
+
+            <p>Thankyou rin, mylove, dahil naging pahinga ka sa mga araw na mabigat ang lahat. Thankyou sa mga ngiti, sa mga tawanan, sa mga comfort, sa mga reassurance, sa mga simpleng updates, sa mga calls, at sa bawat moment na pinaparamdam mong hindi ako nag-iisa. You have given me so many reasons to be happy, and I hope I can give you the same happiness that you always deserve. Sana kahit pagod ka sa work, kahit marami kang iniisip, at kahit may mga araw na parang ang bigat-bigat ng lahat, maalala mong may isang taong handang makinig sa'yo, umintindi sa'yo, at maging pahinga mo rin.</p>
+
+            <p>I want to assure you, mylove, na ikaw pa rin ang pipiliin ko. Ikaw pa rin ang gusto kong makasama, ikaw pa rin ang gusto kong mahalin, at ikaw pa rin ang taong nakikita ko sa mga pangarap ko. Hindi kita minamahal dahil lang sa masasayang moments natin, kundi dahil ikaw ang taong gusto kong makasama kahit sa mga araw na hindi tayo okay, kahit may mga bagay tayong kailangang pag-usapan, at kahit may mga pagkakataong kailangan nating matutong mas umintindi sa isa't isa. I choose you not only when everything feels easy, but also when we need patience, understanding, and effort to make things right.</p>
+
+            <p>Hindi ko gustong maramdaman mong kailangan mong maging perfect para mahalin kita. You can be tired, you can have bad days, you can feel overwhelmed, and you can tell me whenever something is bothering you. Hindi mo kailangang itago sa akin ang nararamdaman mo. Gusto kong maging safe place mo rin ako, yung taong pwede mong lapitan kapag gusto mong magkwento, maglabas ng sama ng loob, o simpleng gusto mo lang ng kasama. I will do my best to love you in a way that gives you peace, not pressure; comfort, not worries; and happiness, not unnecessary pain.</p>
+
+            <p>Mylove, I am so thankful that I get to love someone like you. Ang dami na nating pinagdaanan, pero ang dami ko ring natutunan dahil sa atin. Natutunan kong mas pahalagahan ang pagmamahal, mas maging patient, mas makinig, at mas ipakita sa actions ang mga salitang sinasabi ko. I want our love to keep growing, not just through sweet messages, but through the way we treat each other, the way we understand one another, and the way we continue choosing to make things better.</p>
+
+            <p>Please always remember that you are loved, appreciated, and treasured. Hindi ka nag-iisa sa mga laban mo. I am here, cheering for you, believing in you, and wishing you all the happiness and peace that your heart deserves. I hope today brings you good things, little reasons to smile, and moments that remind you how wonderful life can be.</p>
+
+            <p>I love you so, so, so much, mylove ko. More than these words can ever explain. Thankyou for being you, thankyou for loving me, and thankyou for being part of my life. I will keep choosing you, keep appreciating you, and keep doing my best to make you feel how precious you are to me.</p>
+
+            <p>Have a beautiful morning, mylove. Sana pag gising mo, gumaan agad ang pakiramdam mo at ngumiti ka dahil alam mong mahal na mahal kita. You deserve a day filled with kindness, peace, and happiness. I love you always, my beautiful love.</p>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Made with love, especially for you.</p>
+    <p class="footer-heart">♡</p>
+    <p>Our Love Diary</p>
+</footer>
+
+<div class="photo-viewer" id="photoViewer">
+    <button class="close-viewer" onclick="closePhoto()">&times;</button>
+    <img id="viewerImage" src="" alt="Enlarged diary memory">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
